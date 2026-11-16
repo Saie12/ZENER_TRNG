@@ -1,0 +1,95 @@
+# ---------------------------------------------------------------------------
+# ZENER_TRNG — .gitignore
+# Keep generated, transient and machine-local artefacts out of version control.
+# ---------------------------------------------------------------------------
+
+# --- EasyEDA Pro transient / lock files ---
+*.tmp
+*.temp
+*.lock
+*.eprj2.tmp
+*.epro2.tmp
+~$*
+*.autosave
+*.bak
+*.bak.*
+
+# --- EasyEDA automatic backup archives (regenerable history) ---
+rava8_rng-main_backup/
+*_backup/
+*.epro2.bak
+
+# --- OS cruft ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Editors / IDEs ---
+.idea/
+.vscode/
+*.code-workspace
+.project
+.classpath
+.settings/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# --- Logs / caches ---
+*.log
+logs/
+.cache/
+
+# --- Local secrets / credentials (NEVER commit) ---
+*.env
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+token*
+*_token.txt
+
+# --- Build / packaging output ---
+build/
+dist/
+out/
+target/
+*.tar.gz
+*.7z
+*.rar
+
+# --- Large binary artefacts that are regenerated from source ---
+# (Gerbers are committed; only throwaway ZIP bundles are ignored)
+/*.zip
