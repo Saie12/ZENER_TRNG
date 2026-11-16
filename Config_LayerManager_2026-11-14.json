@@ -1,0 +1,3763 @@
+{
+	"layerManagement": [
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ff0000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c90d0c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 1,
+				"layerName": "Top Layer",
+				"layerType": "TOP",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#999966",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#0696d7",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 15,
+				"layerName": "Route2",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#008000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c90d0c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 16,
+				"layerName": "Route3",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00ff00",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#0696d7",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 17,
+				"layerName": "Route4",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#bc8e00",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c90d0c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 18,
+				"layerName": "Route5",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#70dbfa",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#0696d7",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 19,
+				"layerName": "Route6",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00cc66",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c90d0c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 20,
+				"layerName": "Route7",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#9966ff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#0696d7",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 21,
+				"layerName": "Route8",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#800080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c90d0c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 22,
+				"layerName": "Route9",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#0696d7",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#0696d7",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 23,
+				"layerName": "Route10",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c90d0c",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c90d0c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 24,
+				"layerName": "Route11",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#0696d7",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#0696d7",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 25,
+				"layerName": "Route12",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c90d0c",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c90d0c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 26,
+				"layerName": "Route13",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#0696d7",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#0696d7",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 27,
+				"layerName": "Route14",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c90d0c",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c90d0c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 28,
+				"layerName": "Route15",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ffffaa",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#7f7f55",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 29,
+				"layerName": "Inner15",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#99842f",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#4c4217",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 30,
+				"layerName": "Inner16",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#2e4756",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#17232b",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 31,
+				"layerName": "Inner17",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#3535ff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#1a1a7f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 32,
+				"layerName": "Inner18",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#8000bc",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#40005e",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 33,
+				"layerName": "Inner19",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#43ae5f",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#21572f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 34,
+				"layerName": "Inner20",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c3ecce",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#617667",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 35,
+				"layerName": "Inner21",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#728978",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#39443c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 36,
+				"layerName": "Inner22",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#39503f",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#1c281f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 37,
+				"layerName": "Inner23",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#0c715d",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#06382e",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 38,
+				"layerName": "Inner24",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#5a8a80",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#2d4540",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 39,
+				"layerName": "Inner25",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#2b937e",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#15493f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 40,
+				"layerName": "Inner26",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#23999d",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#114c4e",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 41,
+				"layerName": "Inner27",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#45b4e3",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#225a71",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 42,
+				"layerName": "Inner28",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#215da1",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#102e50",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 43,
+				"layerName": "Inner29",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#4564d7",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#22326b",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 44,
+				"layerName": "Inner30",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#6969e9",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#343474",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 45,
+				"layerName": "Inner31",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#9069e9",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#483474",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 46,
+				"layerName": "Inner32",
+				"layerType": "SIGNAL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#0000ff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#0696d7",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 2,
+				"layerName": "Bottom Layer",
+				"layerType": "BOTTOM",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ffcc00",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 3,
+				"layerName": "Top Silkscreen Layer",
+				"layerType": "TOP_SILK",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#66cc33",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 4,
+				"layerName": "Bottom Silkscreen Layer",
+				"layerType": "BOT_SILK",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#800080",
+				"activeColorAlpha": 0.7,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 5,
+				"layerName": "Top Solder Mask Layer",
+				"layerType": "TOP_SOLDER_MASK",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#aa00ff",
+				"activeColorAlpha": 0.7,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 6,
+				"layerName": "Bottom Solder Mask Layer",
+				"layerType": "BOT_SOLDER_MASK",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 7,
+				"layerName": "Top Paste Mask Layer",
+				"layerType": "TOP_PASTE_MASK",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#800000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 8,
+				"layerName": "Bottom Paste Mask Layer",
+				"layerType": "BOT_PASTE_MASK",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#33cc99",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c82da9",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 9,
+				"layerName": "Top Assembly Layer",
+				"layerType": "TOP_ASSEMBLY",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#5555ff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c82da9",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 10,
+				"layerName": "Bottom Assembly Layer",
+				"layerType": "BOT_ASSEMBLY",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#eee666",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#777333",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 58,
+				"layerName": "Top Stiffener Layer",
+				"layerType": "TOP_STIFFENER",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ccff00",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#667f00",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 59,
+				"layerName": "Bottom Stiffener Layer",
+				"layerType": "BOTTOM_STIFFENER",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ff00ff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#eec643",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 11,
+				"layerName": "Board Outline Layer",
+				"layerType": "OUTLINE",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c0c0c0",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#00cccc",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 12,
+				"layerName": "Multi-Layer",
+				"layerType": "MULTI",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ffffff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 13,
+				"layerName": "Document Layer",
+				"layerType": "DOCUMENT",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#f022f0",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#781178",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 14,
+				"layerName": "Mechanical Layer",
+				"layerType": "MECHANICAL",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#222222",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#111111",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 47,
+				"layerName": "Hole Layer",
+				"layerType": "HOLE",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00cccc",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#006666",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 48,
+				"layerName": "Component Shape Layer",
+				"layerType": "COMPONENT_SHAPE",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#66ffcc",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#337f66",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 49,
+				"layerName": "Component Marking Layer",
+				"layerType": "COMPONENT_MARKING",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#cc9999",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#664c4c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 50,
+				"layerName": "Pin Soldering Layer",
+				"layerType": "PIN_SOLDERING",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ff99ff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#7f4c7f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 51,
+				"layerName": "Pin Floating Layer",
+				"layerType": "PIN_FLOATING",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ffffff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#7f7f7f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 52,
+				"layerName": "Component Model Layer",
+				"layerType": "COMPONENT_MODEL",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#66ff99",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#337f4c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 53,
+				"layerName": "3D Shell Outline Layer",
+				"layerType": "3D_SHELL_OUTLINE",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ffccff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#7f667f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 54,
+				"layerName": "3D Shell Top Layer",
+				"layerType": "3D_SHELL_TOP",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#0066cc",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#003366",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 55,
+				"layerName": "3D Shell Bottom Layer",
+				"layerType": "3D_SHELL_BOTTOM",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#008080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#004040",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 56,
+				"layerName": "Drill Drawing Layer",
+				"layerType": "DRILL_DRAWING",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#6464ff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#32327f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 57,
+				"layerName": "Ratline Layer",
+				"layerType": "OTHER",
+				"locked": true,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ff0000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#ff0000",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 71,
+				"layerName": "Pads",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ff0000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#ff0000",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 72,
+				"layerName": "Vias",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c82da9",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c82da9",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 73,
+				"layerName": "Unrouted",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#afd134",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#afd134",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 74,
+				"layerName": "tOrigins",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#afd134",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#afd134",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 75,
+				"layerName": "bOrigins",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 76,
+				"layerName": "tGlue",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 77,
+				"layerName": "bGlue",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 78,
+				"layerName": "tTest",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 79,
+				"layerName": "bTest",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c90d0c",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c90d0c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 80,
+				"layerName": "tKeepout",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#0696d7",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#0696d7",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 81,
+				"layerName": "bKeepout",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c90d0c",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c90d0c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 82,
+				"layerName": "tRestrict",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#0696d7",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#0696d7",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 83,
+				"layerName": "bRestrict",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 1
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ff0000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#ff0000",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 84,
+				"layerName": "vRestrict",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 85,
+				"layerName": "Drills",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 86,
+				"layerName": "Holes",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 87,
+				"layerName": "Measures",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 88,
+				"layerName": "Reference",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 2
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 89,
+				"layerName": "dxf",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 90,
+				"layerName": "tGND_GNDA",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#0696d7",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#0696d7",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 91,
+				"layerName": "bGND_GNDA",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 92,
+				"layerName": "wert",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 93,
+				"layerName": "tCAD",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 94,
+				"layerName": "tCarbon",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 95,
+				"layerName": "bCarbon",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#8252c2",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#8252c2",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 96,
+				"layerName": "SimResults",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#8252c2",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#8252c2",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 97,
+				"layerName": "SimProbes",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ffba08",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#ffba08",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 98,
+				"layerName": "Modules",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ff0000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#ff0000",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 99,
+				"layerName": "Nets",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#0696d7",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#0696d7",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 100,
+				"layerName": "Busses",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ff0000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#ff0000",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 101,
+				"layerName": "Pins",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c90d0c",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c90d0c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 102,
+				"layerName": "Symbols",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 103,
+				"layerName": "Names",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 104,
+				"layerName": "Values",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 105,
+				"layerName": "Info",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c82da9",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c82da9",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 106,
+				"layerName": "Guide",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ffba08",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#ffba08",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 107,
+				"layerName": "SpiceOrder",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 108,
+				"layerName": "Muster",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ff0000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#ff0000",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 109,
+				"layerName": "Patch_Top",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 110,
+				"layerName": "Vscore",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 111,
+				"layerName": "tMap",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ffe747",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#ffe747",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 112,
+				"layerName": "Name",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 113,
+				"layerName": "tPlate",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 114,
+				"layerName": "bPlate",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 115,
+				"layerName": "Crop",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00ff00",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#00ff00",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 116,
+				"layerName": "tplace-old",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00ffff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#00ffff",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 117,
+				"layerName": "ref-old",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 118,
+				"layerName": "fp0",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 119,
+				"layerName": "LPC17xx",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 120,
+				"layerName": "tSilk",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 121,
+				"layerName": "IDFDebug",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00ffff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#00ffff",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 122,
+				"layerName": "Badge_Outline",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 123,
+				"layerName": "ReferenceISLANDS",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#8252c2",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#8252c2",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 124,
+				"layerName": "Patch_BOT",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 125,
+				"layerName": "PM_Ref",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 126,
+				"layerName": "Rect_Pads",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 127,
+				"layerName": "PF_Ref",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 128,
+				"layerName": "WFL_Ref",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 129,
+				"layerName": "_tsilk",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 130,
+				"layerName": "_bsilk",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 131,
+				"layerName": "tTestmark",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 132,
+				"layerName": "bTestmark",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 133,
+				"layerName": "_tNames",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 134,
+				"layerName": "_bNames",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 135,
+				"layerName": "_tValues",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 136,
+				"layerName": "_bValues",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 137,
+				"layerName": "Mask",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 138,
+				"layerName": "tAdjust",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 139,
+				"layerName": "bAdjust",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 140,
+				"layerName": "Drill_legend",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 141,
+				"layerName": "Notes",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 142,
+				"layerName": "HeatSink",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 143,
+				"layerName": "_bDocu",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 144,
+				"layerName": "FabDoc1",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 145,
+				"layerName": "FabDoc2",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 146,
+				"layerName": "FabDoc3",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 147,
+				"layerName": "Contour",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#0696d7",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#0696d7",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 148,
+				"layerName": "200bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ff0000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#ff0000",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 149,
+				"layerName": "201bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#32c8c8",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#32c8c8",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 150,
+				"layerName": "202bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c90d0c",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c90d0c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 151,
+				"layerName": "203bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ffba08",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#ffba08",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 152,
+				"layerName": "204bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c82da9",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c82da9",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 153,
+				"layerName": "205bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 154,
+				"layerName": "206bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#282828",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#282828",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 155,
+				"layerName": "207bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#8252c2",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#8252c2",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 156,
+				"layerName": "208bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 157,
+				"layerName": "209bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 158,
+				"layerName": "210bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 159,
+				"layerName": "211bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 160,
+				"layerName": "212bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 161,
+				"layerName": "213bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 162,
+				"layerName": "214bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 163,
+				"layerName": "215bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 164,
+				"layerName": "216bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ffdda1",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#ffdda1",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 165,
+				"layerName": "217bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#5fad56",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#5fad56",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 166,
+				"layerName": "218bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00bfb2",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#00bfb2",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 167,
+				"layerName": "219bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#65def1",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#65def1",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 168,
+				"layerName": "220bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c55ea3",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#c55ea3",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 169,
+				"layerName": "221bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#f56416",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#f56416",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 170,
+				"layerName": "222bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#eec643",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#eec643",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 171,
+				"layerName": "223bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#5e897c",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#5e897c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 172,
+				"layerName": "224bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 173,
+				"layerName": "225bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 174,
+				"layerName": "226bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 175,
+				"layerName": "227bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 176,
+				"layerName": "228bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 177,
+				"layerName": "229bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 178,
+				"layerName": "230bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 179,
+				"layerName": "231bmp",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 180,
+				"layerName": "Eagle3D_PG2",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 181,
+				"layerName": "Eagle3D_PG3",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 182,
+				"layerName": "Housing",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 183,
+				"layerName": "Edge",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#32c8c8",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#32c8c8",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 184,
+				"layerName": "Descript",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ff0000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#ff0000",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 185,
+				"layerName": "SMDround",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 186,
+				"layerName": "cooling",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#808080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#808080",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 187,
+				"layerName": "routoute",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#000080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#000040",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 188,
+				"layerName": "Custom118",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#15935f",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#a.492f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 189,
+				"layerName": "Custom119",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#008080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#004040",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 190,
+				"layerName": "Custom120",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#800080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#400040",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 191,
+				"layerName": "Custom121",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#9966ff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#4c337f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 192,
+				"layerName": "Custom122",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00cc66",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#006633",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 193,
+				"layerName": "Custom123",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#70dbfa",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#386d7d",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 194,
+				"layerName": "Custom124",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#bc8e00",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#5e4700",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 195,
+				"layerName": "Custom125",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00ff00",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#007f00",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 196,
+				"layerName": "Custom126",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#008000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#004000",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 197,
+				"layerName": "Custom127",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#999966",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#4c4c33",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 198,
+				"layerName": "Custom128",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#9069e9",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#483474",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 199,
+				"layerName": "Custom129",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#6969e9",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#343474",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 200,
+				"layerName": "Custom130",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#4564d7",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#22326b",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 201,
+				"layerName": "Custom131",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#215da1",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#102e50",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 202,
+				"layerName": "Custom132",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#45b4e3",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#225a71",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 203,
+				"layerName": "Custom133",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#23999d",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#114c4e",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 204,
+				"layerName": "Custom134",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#2b937e",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#15493f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 205,
+				"layerName": "Custom135",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#5a8a80",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#2d4540",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 206,
+				"layerName": "Custom136",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#0c715d",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#06382e",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 207,
+				"layerName": "Custom137",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#39503f",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#1c281f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 208,
+				"layerName": "Custom138",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#728978",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#39443c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 209,
+				"layerName": "Custom139",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c3ecce",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#617667",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 210,
+				"layerName": "Custom140",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#43ae5f",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#21572f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 211,
+				"layerName": "Custom141",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#8000bc",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#40005e",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 212,
+				"layerName": "Custom142",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#3535ff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#1a1a7f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 213,
+				"layerName": "Custom143",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#2e4756",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#17232b",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 214,
+				"layerName": "Custom144",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#99842f",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#4c4217",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 215,
+				"layerName": "Custom145",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ffffaa",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#7f7f55",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 216,
+				"layerName": "Custom146",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#99842f",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#4c4217",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 217,
+				"layerName": "Custom147",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#2e4756",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#17232b",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 218,
+				"layerName": "Custom148",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00b400",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#005a00",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 219,
+				"layerName": "Custom149",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#000080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#000040",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 220,
+				"layerName": "Custom150",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#15935f",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#a.492f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 221,
+				"layerName": "Custom151",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#008080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#004040",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 222,
+				"layerName": "Custom152",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#800080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#400040",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 223,
+				"layerName": "Custom153",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#9966ff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#4c337f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 224,
+				"layerName": "Custom154",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00cc66",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#006633",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 225,
+				"layerName": "Custom155",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#70dbfa",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#386d7d",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 226,
+				"layerName": "Custom156",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#bc8e00",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#5e4700",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 227,
+				"layerName": "Custom157",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00ff00",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#007f00",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 228,
+				"layerName": "Custom158",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#008000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#004000",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 229,
+				"layerName": "Custom159",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#999966",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#4c4c33",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 230,
+				"layerName": "Custom160",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#9069e9",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#483474",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 231,
+				"layerName": "Custom161",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#6969e9",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#343474",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 232,
+				"layerName": "Custom162",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#4564d7",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#22326b",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 233,
+				"layerName": "Custom163",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#215da1",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#102e50",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 234,
+				"layerName": "Custom164",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#45b4e3",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#225a71",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 235,
+				"layerName": "Custom165",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#23999d",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#114c4e",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 236,
+				"layerName": "Custom166",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#2b937e",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#15493f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 237,
+				"layerName": "Custom167",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#5a8a80",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#2d4540",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 238,
+				"layerName": "Custom168",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#0c715d",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#06382e",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 239,
+				"layerName": "Custom169",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#39503f",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#1c281f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 240,
+				"layerName": "Custom170",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#728978",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#39443c",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 241,
+				"layerName": "Custom171",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#c3ecce",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#617667",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 242,
+				"layerName": "Custom172",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#43ae5f",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#21572f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 243,
+				"layerName": "Custom173",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#8000bc",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#40005e",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 244,
+				"layerName": "Custom174",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#3535ff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#1a1a7f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 245,
+				"layerName": "Custom175",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#2e4756",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#17232b",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 246,
+				"layerName": "Custom176",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#99842f",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#4c4217",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 247,
+				"layerName": "Custom177",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#ffffaa",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#7f7f55",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 248,
+				"layerName": "Custom178",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#99842f",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#4c4217",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 249,
+				"layerName": "Custom179",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#2e4756",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#17232b",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 250,
+				"layerName": "Custom180",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00b400",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#005a00",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 251,
+				"layerName": "Custom181",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#000080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#000040",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 252,
+				"layerName": "Custom182",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#15935f",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#a.492f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 253,
+				"layerName": "Custom183",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#008080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#004040",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 254,
+				"layerName": "Custom184",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#800080",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#400040",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 255,
+				"layerName": "Custom185",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#9966ff",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#4c337f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 256,
+				"layerName": "Custom186",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00cc66",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#006633",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 257,
+				"layerName": "Custom187",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#70dbfa",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#386d7d",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 258,
+				"layerName": "Custom188",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#bc8e00",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#5e4700",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 259,
+				"layerName": "Custom189",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#00ff00",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#007f00",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 260,
+				"layerName": "Custom190",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#008000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#004000",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 261,
+				"layerName": "Custom191",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#999966",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#4c4c33",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 262,
+				"layerName": "Custom192",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#9069e9",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#483474",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 263,
+				"layerName": "Custom193",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#6969e9",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#343474",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 264,
+				"layerName": "Custom194",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#4564d7",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#22326b",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 265,
+				"layerName": "Custom195",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#215da1",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#102e50",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 266,
+				"layerName": "Custom196",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#45b4e3",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#225a71",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 267,
+				"layerName": "Custom197",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#23999d",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#114c4e",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 268,
+				"layerName": "Custom198",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#2b937e",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#15493f",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 269,
+				"layerName": "Custom199",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#5a8a80",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#2d4540",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 270,
+				"layerName": "Custom200",
+				"layerType": "CUSTOM",
+				"locked": false,
+				"status": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"activeColor": "#000000",
+				"activeColorAlpha": 1,
+				"deactiveColor": "#000000",
+				"deactiveColorAlpha": 0.5,
+				"layerId": 361,
+				"layerName": "Dielectric2",
+				"layerType": "SUBSTRATE",
+				"locked": false,
+				"status": 0
+			}
+		}
+	],
+	"physicalStacking": [
+		{
+			"selected": false,
+			"values": {
+				"Layer Id": 3,
+				"Layer": "Top Silkscreen Layer",
+				"Layer Type": "TOP_SILK",
+				"Type": "Silk Layer",
+				"Material": "",
+				"Thickness": 0,
+				"Permittivity": 0,
+				"Loss Tangent": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"Layer Id": 7,
+				"Layer": "Top Paste Mask Layer",
+				"Layer Type": "TOP_PASTE_MASK",
+				"Type": "PasteMask Layer",
+				"Material": "",
+				"Thickness": 0,
+				"Permittivity": 0,
+				"Loss Tangent": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"Layer Id": 5,
+				"Layer": "Top Solder Mask Layer",
+				"Layer Type": "TOP_SOLDER_MASK",
+				"Type": "SolderMask Layer",
+				"Material": "",
+				"Thickness": 0.0100076,
+				"Permittivity": 3.3,
+				"Loss Tangent": 0.02
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"Layer Id": 1,
+				"Layer": "Top Layer",
+				"Layer Type": "TOP",
+				"Type": "Copper",
+				"Material": "",
+				"Thickness": 0.03500119999999999,
+				"Permittivity": 0,
+				"Loss Tangent": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"Layer Id": 361,
+				"Layer": "Dielectric2",
+				"Layer Type": "SUBSTRATE",
+				"Type": "Substrate",
+				"Material": "FR4",
+				"Thickness": 1.5999967999999998,
+				"Permittivity": 4.5,
+				"Loss Tangent": 0.02
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"Layer Id": 2,
+				"Layer": "Bottom Layer",
+				"Layer Type": "BOTTOM",
+				"Type": "Copper",
+				"Material": "",
+				"Thickness": 0.03500119999999999,
+				"Permittivity": 0,
+				"Loss Tangent": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"Layer Id": 6,
+				"Layer": "Bottom Solder Mask Layer",
+				"Layer Type": "BOT_SOLDER_MASK",
+				"Type": "SolderMask Layer",
+				"Material": "",
+				"Thickness": 0.0100076,
+				"Permittivity": 3.3,
+				"Loss Tangent": 0.02
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"Layer Id": 8,
+				"Layer": "Bottom Paste Mask Layer",
+				"Layer Type": "BOT_PASTE_MASK",
+				"Type": "PasteMask Layer",
+				"Material": "",
+				"Thickness": 0,
+				"Permittivity": 0,
+				"Loss Tangent": 0
+			}
+		},
+		{
+			"selected": false,
+			"values": {
+				"Layer Id": 4,
+				"Layer": "Bottom Silkscreen Layer",
+				"Layer Type": "BOT_SILK",
+				"Type": "Silk Layer",
+				"Material": "",
+				"Thickness": 0,
+				"Permittivity": 0,
+				"Loss Tangent": 0
+			}
+		}
+	]
+}
