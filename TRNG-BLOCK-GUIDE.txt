@@ -1,0 +1,211 @@
+============================================================================
+  TRNG MODULE  -  BLOCK PLACEMENT & WIRING GUIDE
+  Sheet: rng_rava_1    Page A4  (usable x 80-1109, y 80-761)
+============================================================================
+
+HOW TO PLACE:
+  * Press  V D  in EasyEDA Pro to zoom the whole sheet into view.
+  * Drag each part listed below so its body TOP-LEFT corner lands on
+    the X,Y given.  (Grid is 10 mil, so the numbers snap cleanly.)
+
+----------------------------------------------------------------------------
+BLOCK PWR : POWER SUPPLY  (5V in -> 25.5V boost, MT3608)
+   draw a box around:   x 120 .. 385   y 130 .. 325
+----------------------------------------------------------------------------
+  REF       VALUE             PART                         X     Y
+  U1        MT3608                                       120   130
+  D4        SS34                                         250   140
+  C1        22UF                                         285   140
+  L1        KMNR4012                                     200   145
+  R2        10kΩ                                         200   205
+  R6        412kΩ                                        240   205
+  C2        22UF                                         285   205
+  U2        贴片钽电容100uF+-20%6.                            325   205
+  V_MON     PINHD-1X3                                    265   255
+  CBB       1uF                                          200   265
+
+----------------------------------------------------------------------------
+BLOCK REF : 2.5V PRECISION REFERENCE  (LM4040)
+   draw a box around:   x 480 .. 645   y 130 .. 255
+----------------------------------------------------------------------------
+  REF       VALUE             PART                         X     Y
+  U3        LM4040C25IDBZTG4                             480   130
+  R7        2kΩ                                          585   130
+  CH        1uF                                          480   195
+  2.5V      PINHD-1X1LARGE                               545   195
+
+----------------------------------------------------------------------------
+BLOCK CONN : OUTPUT CONNECTOR + ESD PROTECTION  (to external MCU)
+   draw a box around:   x 760 .. 1020   y 130 .. 255
+----------------------------------------------------------------------------
+  REF       VALUE             PART                         X     Y
+  P1        PH2.0-4P WT                                  760   130
+  R4        100Ω                                         840   130
+  D5        PESD5V0S1BA                                  890   130
+  RND1_MON  PINHD-1X3                                    960   130
+  R5        100Ω                                         840   170
+  D6        PESD5V0S1BA                                  890   170
+  RND2_MON  PINHD-1X3                                    960   195
+
+----------------------------------------------------------------------------
+BLOCK ZENER : ZENER AVALANCHE NOISE SOURCES  (4 channels)
+   draw a box around:   x 120 .. 275   y 400 .. 595
+----------------------------------------------------------------------------
+  REF       VALUE             PART                         X     Y
+  Z1        24V                                          120   400
+  RZ1       50K                                          160   400
+  RUP       22                                           215   400
+  Z2        24V                                          120   445
+  RZ2       50K                                          160   445
+  RUM       22                                           215   445
+  Z3        24V                                          120   490
+  RZ3       50K                                          160   490
+  ZBF       24V                                          215   490
+  Z4        24V                                          120   535
+  RZ4       50K                                          160   535
+  ZBR       24V                                          215   535
+
+----------------------------------------------------------------------------
+BLOCK OPA : OP-AMPLIFIER STAGES  (TLV9064 x2 = 8 amplifiers)
+   draw a box around:   x 300 .. 520   y 400 .. 745
+----------------------------------------------------------------------------
+  REF       VALUE             PART                         X     Y
+  OA1       TLV9064IDR                                   300   400
+  OA2       TLV9064IDR                                   380   400
+  R1A       10K                                          460   400
+  R1B       10K                                          460   420
+  CZ1       10nF                                         460   445
+  OA1       TLV9064IDR                                   300   480
+  OA2       TLV9064IDR                                   380   480
+  R2A       10K                                          460   480
+  R2B       10K                                          460   500
+  CZ2       10nF                                         460   525
+  OA1       TLV9064IDR                                   300   560
+  OA2       TLV9064IDR                                   380   560
+  R3A       10K                                          460   560
+  R3B       10K                                          460   580
+  CZ3       10nF                                         460   605
+  OA1       TLV9064IDR                                   300   640
+  OA2       TLV9064IDR                                   380   640
+  R4A       10K                                          460   640
+  R4B       10K                                          460   660
+  CZ4       10nF                                         460   685
+
+----------------------------------------------------------------------------
+BLOCK CMP : COMPARATORS + DECOUPLING  (TLV3202)
+   draw a box around:   x 560 .. 680   y 400 .. 730
+----------------------------------------------------------------------------
+  REF       VALUE             PART                         X     Y
+  CMP       TLV3202                                      560   400
+  CMP       TLV3202                                      560   480
+  CO1       1uF                                          560   560
+  CC        1uF                                          620   560
+  CO2       1uF                                          560   585
+  CA        100nF                                        620   585
+  CM1       1uF                                          620   615
+  CM2       100nF                                        620   640
+  CU        1uF                                          620   670
+
+============================================================================
+WIRING  -  CONNECT THESE PINS TO EACH OTHER  (by net name)
+============================================================================
+
+  NET [2.5V]   - 8 pins
+     CH.2   2.5V.1   OA1.10   OA1.12   OA2.10   OA2.12   U3.1   R7.2   
+
+  NET [AVA_Z1]   - 4 pins
+     RND1_MON.2   R1B.1   OA1.14   CMP.2   
+
+  NET [AVA_Z2]   - 4 pins
+     RND1_MON.1   R2B.1   OA1.8   CMP.3   
+
+  NET [AVA_Z3]   - 4 pins
+     RND2_MON.3   R3B.1   OA2.14   CMP.5   
+
+  NET [AVA_Z4]   - 4 pins
+     RND2_MON.2   R4B.1   OA2.8   CMP.6   
+
+  NET [BV]   - 10 pins
+     CBB.1   V_MON.3   ZBF.A   Z2.C   Z3.C   Z4.C   Z1.C   D4.1   C2.1   
+     R6.1   
+
+  NET [CMP1]   - 3 pins
+     RND1_MON.3   CMP.1   R4.1   
+
+  NET [CMP2]   - 3 pins
+     RND2_MON.1   CMP.7   R5.1   
+
+  NET [FB_NODE]   - 3 pins
+     U1.3   R2.1   R6.2   
+
+  NET [GND]   - 27 pins
+     CO1.2   CO2.2   CC.2   CH.1   CU.1   CM1.1   CBB.2   CA.1   CM2.1   
+     ZBR.A   RZ1.1   RZ2.1   RZ3.1   RZ4.1   OA1.11   OA2.11   CMP.4   
+     U1.2   C1.2   C2.2   U2.2   R2.2   U3.2   D5.2   D6.1   D6.2   P1.3   
+
+  NET [N$1]   - 2 pins
+     CZ1.2   R1A.2   
+
+  NET [N$10]   - 3 pins
+     Z3.A   RZ3.2   OA2.3   
+
+  NET [N$11]   - 2 pins
+     CZ3.2   R3A.2   
+
+  NET [N$12]   - 3 pins
+     R3A.1   R3B.2   OA2.13   
+
+  NET [N$13]   - 3 pins
+     CZ4.1   OA2.6   OA2.7   
+
+  NET [N$14]   - 3 pins
+     Z4.A   RZ4.2   OA2.5   
+
+  NET [N$15]   - 2 pins
+     CZ4.2   R4A.2   
+
+  NET [N$16]   - 3 pins
+     R4A.1   R4B.2   OA2.9   
+
+  NET [N$19]   - 2 pins
+     ZBF.C   ZBR.C   
+
+  NET [N$2]   - 3 pins
+     CZ1.1   OA1.2   OA1.1   
+
+  NET [N$3]   - 3 pins
+     Z1.A   RZ1.2   OA1.3   
+
+  NET [N$4]   - 3 pins
+     R1B.2   R1A.1   OA1.13   
+
+  NET [N$5]   - 3 pins
+     CZ2.1   OA1.6   OA1.7   
+
+  NET [N$6]   - 3 pins
+     Z2.A   RZ2.2   OA1.5   
+
+  NET [N$7]   - 2 pins
+     CZ2.2   R2A.2   
+
+  NET [N$8]   - 3 pins
+     R2A.1   R2B.2   OA1.9   
+
+  NET [N$9]   - 3 pins
+     CZ3.1   OA2.2   OA2.1   
+
+  NET [SW_NODE]   - 2 pins
+     U1.1   L1.1   
+
+  NET [SW_NODE2]   - 2 pins
+     L1.2   D4.2   
+
+  NET [V5]   - 14 pins
+     CO1.1   CO2.1   CC.1   CM1.2   CM2.2   V_MON.2   OA1.4   OA2.4   
+     CMP.8   U1.4   U1.5   C1.1   P1.4   R7.1   
+
+  NET [V_CMP]   - 3 pins
+     D5.1   P1.1   R4.2   
+
+  NET [V_CMP2]   - 2 pins
+     P1.2   R5.2   
