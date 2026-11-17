@@ -93,3 +93,18 @@ target/
 # --- Large binary artefacts that are regenerated from source ---
 # (Gerbers are committed; only throwaway ZIP bundles are ignored)
 /*.zip
+
+# --- Agent working files: not project source, keep out of the repo ---
+# Generated review/routing documents and tooling exports belong on the local
+# workstation, not in version control.
+/DESIGN_CHECKLIST.md
+/ROUTING_PLAN.md
+/Config_*.json
+/Info_*.csv
+/_rollback/
+/.pcbview.png
+/.check*.json
+/.silk*.json
+/.autoroute.json
+/.routeshort.json
+/.rs*_out.json
