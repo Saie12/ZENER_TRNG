@@ -2,6 +2,8 @@
 
 **A compact Zener-avalanche True Random Number Generator module** — schematic, PCB, fabrication package and a full design book.
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Documentation](https://img.shields.io/badge/docs-online-blue.svg) [![KiCad](https://img.shields.io/badge/PCB-KiCad-51006e.svg)](https://www.kicad.org/)
+
 ---
 
 ![3D render — front](datasheets/3D_ZENER_TRNG_2026-11-19.png)
