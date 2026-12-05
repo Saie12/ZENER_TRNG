@@ -53,13 +53,23 @@ MCU samples to produce random bits.
 |---|---|
 | Schematic DRC | 0 violations |
 | PCB DRC | **passed** |
-| Routing | 36/36 signal nets connected, 0 shorts |
-| `dangling` copper | 0 |
-| `floatingIsland` / `powerNotPoured` | 0 |
-| `widthUnderSpec` / `viaInPad` / `singleLayerVia` | 0 |
+| Nets | 36 signal nets routed + GND poured both layers |
+| `dangling` / `floatingIsland` / `netlessPour` | 0 |
+| `powerNotPoured` / `viaInPad` / `singleLayerVia` | 0 |
+| `widthUnderSpec` / `netlessViaInPad` | 0 |
+| Silkscreen designators rotated off-axis | **0** (aligned) |
 
-Remaining warnings are cosmetic only: 32 sideways designators, 5 forty-five-degree
-routing bends, 1 off-grid trace.
+Remaining warnings are cosmetic or advisory, none electrical:
+
+| Warning | Count | Nature |
+|---|---:|---|
+| Silk over pad | 16 | designator text over a pad — fab clips it |
+| Silk off board edge | 2 | designator text outside the outline |
+| Parallel coupling (< 3×W) | 27 | adjacent signal traces on analog/feedback nets — advisory |
+| Designator size vs. net-class width | 6 | cosmetic |
+| Duplicate segment (collinear overlap) | 1 | redundant copper, mergeable |
+| 45° bends flagged as acute traps | 5 | false positive — 45° routing is standard |
+| Non-orthogonal (127.4°) | 1 | cosmetic, any angle manufactures fine |
 
 ## Repository layout
 
