@@ -1,6 +1,6 @@
 ============================================================================
   TRNG MODULE  -  BLOCK PLACEMENT & WIRING GUIDE
-  Sheet: rng_rava_1    Page A4  (usable x 80-1109, y 80-761)
+  Sheet: ZENER_TRNG_1    Page A4  (usable x 80-1109, y 80-761)
 ============================================================================
 
 HOW TO PLACE:

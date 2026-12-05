@@ -15,7 +15,6 @@
 *.bak.*
 
 # --- EasyEDA automatic backup archives (regenerable history) ---
-rava8_rng-main_backup/
 *_backup/
 *.epro2.bak
 

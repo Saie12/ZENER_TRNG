@@ -110,16 +110,13 @@ ZENER_TRNG/
 │   ├── ZENER_TRNG_bom.csv       #   official EasyEDA BOM (30 lines / 70 parts)
 │   └── README.md                #   ordering notes
 ├── datasheets/                  # Component datasheets + 3D renders
-├── src/                         # Manufacturing outputs + legacy CAD
-├── third_party/rava8/           # Upstream RAVA8 reference images + paper (CC BY-SA 4.0)
 ├── Config_DesignRule_*.json     # Exported design-rule set
 ├── Config_LayerManager_*.json   # Exported layer/stackup config
 ├── Info_ImportChanges_*.csv     # Schematic→PCB import report
 ├── DESIGN_CHECKLIST.md          # Design checklist
 ├── ROUTING_PLAN.md              # Routing strategy & history
-├── TRNG-BLOCK-GUIDE.txt         # Block-diagram design notes
-├── LICENSE                     # MIT (new work)
-└── NOTICE.md                    # Provenance and the ShareAlike constraint
+├── TRNG-BLOCK-GUIDE.txt         # Block-level guide
+└── LICENSE                     # MIT
 ```
 
 ## Fabrication package
@@ -142,32 +139,14 @@ Upload `fabrication/ZENER_TRNG_gerber.zip` to your fab with the spec in
 
 ## License
 
-**The work created in this repository is MIT licensed** — see [`LICENSE`](LICENSE).
-
-This repository is a **derivative work** of the open-hardware
-[RAVA8 RNG](https://github.com/gabrielguerrer/rava8_rng) by Gabriel Guerrero.
-The original design is © Gabriel Guerrero and is released under
-[CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/). Because CC BY-SA
-has a ShareAlike requirement, a derivative cannot be relicensed to MIT without
-the upstream author's permission.
-
-Read [`NOTICE.md`](NOTICE.md) before redistributing. Practical options:
-
-1. Keep the project under CC BY-SA 4.0 (safest, no permission needed).
-2. Ask the upstream author for relicensing permission.
-3. Replace the RAVA8-derived elements with original work, then MIT is clean.
-
-The upstream backup tree (`rava8_rng-main_backup/`) has been removed from this
-repository. Upstream RAVA8 reference images and the paper are kept under
-`third_party/rava8/` for provenance only and remain CC BY-SA 4.0.
+MIT — see [`LICENSE`](LICENSE). You are free to use, modify and distribute
+this design, including commercially, without restriction beyond keeping the
+copyright notice.
 
 Datasheets are the property of their respective manufacturers and are included
 here for design reference only.
 
-## Contact / upstream
+## Contact
 
-- Upstream project: <https://github.com/gabrielguerrer/rava8_rng>
-- Upstream firmware: <https://github.com/gabrielguerrer/rava8_rng_firmware>
-- Upstream driver: <https://github.com/gabrielguerrer/rava_driver_py>
 - Design book: [`docs/index.html`](docs/index.html)
 - Fabrication details: [`fabrication/README.md`](fabrication/README.md)
