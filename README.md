@@ -63,13 +63,16 @@ Remaining warnings are cosmetic or advisory, none electrical:
 
 | Warning | Count | Nature |
 |---|---:|---|
-| Silk over pad | 16 | designator text over a pad — fab clips it |
-| Silk off board edge | 2 | designator text outside the outline |
 | Parallel coupling (< 3×W) | 27 | adjacent signal traces on analog/feedback nets — advisory |
 | Designator size vs. net-class width | 6 | cosmetic |
 | Duplicate segment (collinear overlap) | 1 | redundant copper, mergeable |
 | 45° bends flagged as acute traps | 5 | false positive — 45° routing is standard |
 | Non-orthogonal (127.4°) | 1 | cosmetic, any angle manufactures fine |
+
+Silkscreen is clean: all designators upright, none over a pad, none off the
+outline. Silk positions come from `pcb silk-plan`, which places each label in
+a legal slot (measured text extents, clearance to pads/bodies/other labels/
+board edge) rather than nudging the old coordinates.
 
 ## Repository layout
 
