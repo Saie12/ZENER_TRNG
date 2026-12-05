@@ -16,6 +16,16 @@
 
 ---
 
+## About
+
+ZENER_TRNG is a Zener-avalanche true random number generator: an on-board boost rail,
+a 2.5 V reference, two differentially compared noise channels and a clean digital output
+for a host microcontroller.
+
+Inspired by the Zener-avalanche TRNG concept.
+
+The full design book lives in [`docs/index.html`](docs/index.html).
+
 ## What it is
 
 ZENER_TRNG extracts entropy from the **avalanche breakdown of reverse-biased Zener diodes**. Two independent noise channels are compared by a comparator; the resulting pulse train has unpredictable rising-edge timing, which a host MCU samples to produce random bits.
@@ -72,6 +82,8 @@ The full design book is in **`docs/index.html`** — a single, self-contained HT
 11. 3D model
 12. Bring-up and conditioning (von Neumann, health tests)
 
+To read it online, enable GitHub Pages once (see below); otherwise open the file directly:
+
 Open it directly in a browser:
 
 ```bash
@@ -84,13 +96,20 @@ or serve it:
 cd docs && python3 -m http.server 8000
 ```
 
+**GitHub Pages (free, public repo):** Settings → Pages → *Deploy from a branch* →
+`master` / `/docs` → Save. The book is then served at
+`https://saie12.github.io/ZENER_TRNG/`. Private repositories need a paid plan for Pages,
+so on a private repo the book is best read locally or via the file above.
+
 ## Repository layout
 
 ```
 ZENER_TRNG/
 ├── ZENER_TRNG-main.epro2        # EasyEDA Pro project (schematic + PCB)  ← source of truth
 ├── docs/
-│   └── index.html               # the design book (schematics, PCB, calcs, BOM, pinout, philosophy)
+│   ├── index.html               # the design book (schematics, PCB, calcs, BOM, pinout, philosophy)
+│   ├── .nojekyll                # Pages: serve the folder verbatim
+│   └── images/                  # book figures (schematic + PCB screenshots)
 ├── images/
 │   ├── sch_page1.png            # schematic page 1 screenshot
 │   ├── sch_page2.png            # schematic page 2 screenshot
