@@ -4,15 +4,17 @@
 
 ---
 
+![3D render — front](datasheets/3D_ZENER_TRNG_2026-11-19.png)
+
+![3D render — alternate view](datasheets/3D_ZENER_TRNG_2026-11-19(1).png)
+
+![PCB layout — top view](images/pcb_top.png)
+
 ![Schematic — page 1](images/sch_page1.png)
 
 ![Schematic — page 2](images/sch_page2.png)
 
-![PCB top view](images/pcb_top.png)
-
-![3D render — front](datasheets/3D_ZENER_TRNG_2026-11-19.png)
-
-![3D render — alternate view](datasheets/3D_ZENER_TRNG_2026-11-19(1).png)
+<sub>Order: 3D model → PCB layout → schematics.</sub>
 
 ---
 
@@ -82,7 +84,9 @@ The full design book is in **`docs/index.html`** — a single, self-contained HT
 11. 3D model
 12. Bring-up and conditioning (von Neumann, health tests)
 
-To read it online, enable GitHub Pages once (see below); otherwise open the file directly:
+The book typesets real equations (KaTeX) and draws its block diagrams as Mermaid
+graphs; every diagram is clickable to zoom and pan. To read it online, enable GitHub
+Pages once (see below); otherwise open the file directly:
 
 Open it directly in a browser:
 
@@ -107,9 +111,12 @@ so on a private repo the book is best read locally or via the file above.
 ZENER_TRNG/
 ├── ZENER_TRNG-main.epro2        # EasyEDA Pro project (schematic + PCB)  ← source of truth
 ├── docs/
-│   ├── index.html               # the design book (schematics, PCB, calcs, BOM, pinout, philosophy)
+│   ├── index.html               # the design book (KaTeX equations, Mermaid diagrams, schematics, PCB, calcs, BOM, pinout, philosophy)
 │   ├── .nojekyll                # Pages: serve the folder verbatim
-│   └── images/                  # book figures (schematic + PCB screenshots)
+│   ├── vendor/                  # KaTeX + Mermaid, so the book works offline
+│   └── images/
+│       ├── sch_page1.png sch_page2.png pcb_top.png
+│       └── datasheets/          # cropped datasheet pages used in Chapter 4.7
 ├── images/
 │   ├── sch_page1.png            # schematic page 1 screenshot
 │   ├── sch_page2.png            # schematic page 2 screenshot
