@@ -1,0 +1,8 @@
+{
+  "format": "obj",
+  "source": "EasyEDA get3DFile",
+  "board": "52caa9452ee66dee",
+  "file": "board-3d.obj.zip",
+  "size": 1999956,
+  "note": "Fiducial components FID1-FID3 have no model (bare copper); all 71 placed parts bound."
+}
